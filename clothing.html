@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сетка на 3 колонки</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="view-all.css">
+  <link rel="icon" type="image/png" href="favicon_io (1)/favicon-32x32.png">
+</head>
+
+<body>
+
+
+  <nav class="navbar navbar-expand-lg navbar-light navbar-custom">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html"><img src="favicon_io (1)/favicon-32x32.png" alt="index.html"
+          width="35"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-togglclothing.html" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Man
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="clothing.html">View All</a></li>
+              <!-- Подменю -->
+              <li class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="clothing.html">Clothing</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="clothing.html">Outerwear</a></li>
+                  <li><a class="dropdown-item" href="clothing.html">Jeans</a></li>
+
+                </ul>
+              </li>
+              <li><a class="dropdown-item" href="clothing.html">New Arrivals</a>
+
+
+              </li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item sale-item" href="clothing.html">Sale</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-togglclothing.html" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Women
+            </a>
+
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item" href="clothing.html">View All</a></li>
+              <!-- Подменю -->
+              <li class="dropdown-submenu">
+                <a class="dropdown-item dropdown-toggle" href="clothing.html">Clothing</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="clothing.html">Outerwear</a></li>
+                  <li><a class="dropdown-item" href="clothing.html">Jeans</a></li>
+
+                </ul>
+              </li>
+              <li><a class="dropdown-item" href="clothing.html">New Arrivals</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item sale-item" href="clothing.html">Sale</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="clothing.html" id="navbar" role="button" data-bs-toggle="" aria-expanded="false">
+              New Arrivals
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-iteclothing.html">Action</a></li>
+              <li><a class="dropdown-iteclothing.html">Another action</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-iteclothing.html">Something else here</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link " href="clothing.html" id="navbar" role="button" data-bs-toggle="" aria-expanded="false">
+              Sale
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-iteclothing.html">Action</a></li>
+              <li><a class="dropdown-iteclothing.html">Another action</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-iteclothing.html">Something else here</a></li>
+            </ul>
+          </li>
+        </ul>
+        <a class="nav-link px-3" href="login.html" id="navbarn" role="button">
+          Login
+        </a>
+        <form class="d-flex">
+          <input class="form-control search-input me-2" type="search" placeholder="Search">
+
+
+          <a class="nav-link active" href="#" data-bs-toggle="offcanvas" data-bs-target="#cartSidebar"
+            aria-controls="cartSidebar">
+            <img src="image/pngegg.png" alt="Корзина" width="29">
+          </a>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+
+
+
+
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartSidebar" aria-labelledby="cartSidebarLabel">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title" id="cartSidebarLabel">Корзина</h5>
+      <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <ul class="list-group mb-3">
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          Product 1
+          <span>1 × $20</span>
+        </li>
+        <li class="list-group-item d-flex justify-content-between align-items-center">
+          Product 2
+          <span>2 × $15</span>
+        </li>
+      </ul>
+      <div class="d-grid">
+        <button class="btn btn-dark">Оформить заказ</button>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="container-fluid mx-0  mb-3 my-1 px-2">
+    <div class="row g-3">
+      <div class="container-fluid mx-0 my-4 px-2">
+        <div class="row g-1">
+
+          <div class="col-6 col-md-3">
+            <div class="product-item">
+              <a href="jeans.html" class="image-link">
+                <img src="image/JMJE6153_F1_1025_0ae322c2-ef7a-4af5-8978-85e0624e1fa5.webp" alt="Black Jacket"
+                  class="img-main">
+                <img src="image/JMJE6153_FLF1_1025_93b88db5-6f95-4aa2-a0cd-9e9118f1d555.webp" alt="Black Jacket Hover"
+                  class="img-hover">
+              </a>
+              <p class="product-name">Jeans Denim</p>
+              <p class="product-price">199 $</p>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <div class="product-item">
+              <a href="jeans.html" class="image-link">
+                <img src="image/JMJE6153_F1_1025_0ae322c2-ef7a-4af5-8978-85e0624e1fa5.webp" alt="Blue Jacket"
+                  class="img-main">
+                <img src="image/JMJE6153_FLF1_1025_93b88db5-6f95-4aa2-a0cd-9e9118f1d555.webp" alt="Blue Jacket Hover"
+                  class="img-hover">
+              </a>
+              <p class="product-name">Jeans Denim</p>
+              <p class="product-price">199 $</p>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <div class="product-item">
+              <a href="jeans.html" class="image-link">
+                <img src="image/JMJE6153_F1_1025_0ae322c2-ef7a-4af5-8978-85e0624e1fa5.webp" alt="Beige Coat"
+                  class="img-main">
+                <img src="image/JMJE6153_FLF1_1025_93b88db5-6f95-4aa2-a0cd-9e9118f1d555.webp" alt="Beige Coat Hover"
+                  class="img-hover">
+              </a>
+              <p class="product-name">Jeans Denim</p>
+              <p class="product-price">199 $</p>
+            </div>
+          </div>
+
+          <div class="col-6 col-md-3">
+            <div class="product-item">
+              <a href="jeans.html" class="image-link">
+                <img src="image/JMJE6153_F1_1025_0ae322c2-ef7a-4af5-8978-85e0624e1fa5.webp" alt="Grey Hoodie"
+                  class="img-main">
+                <img src="image/JMJE6153_FLF1_1025_93b88db5-6f95-4aa2-a0cd-9e9118f1d555.webp" alt="Grey Hoodie Hover"
+                  class="img-hover">
+              </a>
+              <p class="product-name">Jeans Denim</p>
+              <p class="product-price">199 $</p>
+            </div>
+          </div>
+
+
+          <div class="col-6 col-md-3">
+            <div class="product-item">
+              <a href="jeans.html" class="image-link">
+                <img src="image/JMJE6153_F1_1025_0ae322c2-ef7a-4af5-8978-85e0624e1fa5.webp" alt="Black Jacket"
+                  class="img-main">
+                <img src="image/JMJE6153_FLF1_1025_93b88db5-6f95-4aa2-a0cd-9e9118f1d555.webp" alt="Black Jacket Hover"
+                  class="img-hover">
+              </a>
+              <p class="product-name">Jeans Denim</p>
+              <p class="product-price">199 $</p>
+            </div>
+          </div>
+
+
+
+
+
+          <div class="col-6 col-md-3">
+            <div class="product-item">
+              <a href="jeans.html" class="image-link">
+                <img src="image/JMJE6153_F1_1025_0ae322c2-ef7a-4af5-8978-85e0624e1fa5.webp" alt="Black Jacket"
+                  class="img-main">
+                <img src="image/JMJE6153_FLF1_1025_93b88db5-6f95-4aa2-a0cd-9e9118f1d555.webp" alt="Black Jacket Hover"
+                  class="img-hover">
+              </a>
+              <p class="product-name">Jeans Denim</p>
+              <p class="product-price">199 $</p>
+            </div>
+          </div>
+
+
+
+          <div class="col-6 col-md-3">
+            <div class="product-item">
+              <a href="jeans.html" class="image-link">
+                <img src="image/JMJE6153_F1_1025_0ae322c2-ef7a-4af5-8978-85e0624e1fa5.webp" alt="Black Jacket"
+                  class="img-main">
+                <img src="image/JMJE6153_FLF1_1025_93b88db5-6f95-4aa2-a0cd-9e9118f1d555.webp" alt="Black Jacket Hover"
+                  class="img-hover">
+              </a>
+              <p class="product-name">Jeans Denim</p>
+              <p class="product-price">199 $</p>
+            </div>
+          </div>
+
+
+
+          <div class="col-6 col-md-3">
+            <div class="product-item">
+              <a href="jeans.html" class="image-link">
+                <img src="image/JMJE6153_F1_1025_0ae322c2-ef7a-4af5-8978-85e0624e1fa5.webp" alt="Black Jacket"
+                  class="img-main">
+                <img src="image/JMJE6153_FLF1_1025_93b88db5-6f95-4aa2-a0cd-9e9118f1d555.webp" alt="Black Jacket Hover"
+                  class="img-hover">
+              </a>
+              <p class="product-name">Jeans Denim</p>
+              <p class="product-price">199 $</p>
+            </div>
+          </div>
+
+
+
+
+
+
+
+
+
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+
+
+
+
+
+
+
+  </div>
+  </div>
+  </div>
+  </div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <footer>
+
+    <footer class="pt-4 pb-3">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4">
+            <h5>About the company</h5>
+            <p><a href="#">Stores</a></p>
+            <p><a href="#">Contacts</a></p>
+            <p><a href="#">Job</a></p>
+          </div>
+          <div class="col-md-4">
+            <h5>Links</h5>
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-light text-decoration-none">Home</a></li>
+              <li><a href="#" class="text-light text-decoration-none">Catalog</a></li>
+              <li><a href="#" class="text-light text-decoration-none">Size chart</a></li>
+              <li><a href="#" class="text-light text-decoration-none">Payment</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h5>Social media</h5>
+            <a href="#"><img
+                src="image/vecteezy_tiktok-logo-png-tikok-icon-transparent-png-tikok-app-logo-png_18930574.png"
+                alt="Facebook" width="50"></a>
+            <a href="#"><img src="image/black-instagram-logo-3497.png" alt="Instagram" width="30"></a>
+          </div>
+        </div>
+        <hr class="bg-light">
+        <div class="text-center">
+          <p class="mb-0">© 2025 Faschion. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+
+  </footer>
+
+  <a href="">
+</body></a>
+
+</html>
